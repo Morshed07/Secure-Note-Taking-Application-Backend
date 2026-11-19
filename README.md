@@ -12,6 +12,7 @@ REST API for a secure note-taking application built with Node.js, Express, and M
   - Scenario 1: Group users by interests (`collection.aggregate()`)
   - Scenario 2: Retrieve user posts with `$lookup`
 - **Pagination**: Implemented across all collection list views
+- **Rate Limiting**: Configured using `express-rate-limit` with strict brute-force protection for `/api/auth/*` and general DDoS protection for `/api/*`
 
 ## Setup & Running
 
